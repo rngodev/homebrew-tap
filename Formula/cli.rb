@@ -1,21 +1,21 @@
 class Cli < Formula
   desc 'The CLI for the rngo data simulation API'
   homepage 'https://rngo.dev/docs/cli'
-  version '0.41.0'
+  version '0.42.0'
 
   if OS.mac? && Hardware::CPU.intel?
-    url 'https://github.com/rngodev/rngo/releases/download/0.41.0/rngo-0.41.0-x86_64-apple-darwin.zip'
-    sha256 '077be6500660452d75430aed763b99c5131586ba3246903de47c797f2d604611'
+    url 'https://github.com/rngodev/rngo/releases/download/0.42.0/rngo-0.42.0-x86_64-apple-darwin.zip'
+    sha256 '0391c9f52aa8c6bb509e93ea33339d00e8c8c85ed954eb0ded6938c588e436c6'
   end
 
   if OS.mac? && Hardware::CPU.arm?
-    url 'https://github.com/rngodev/rngo/releases/download/0.41.0/rngo-0.41.0-aarch64-apple-darwin.zip'
-    sha256 'b47a2f6d62f1c649817680b1049bf342d23723ea83c43ed9be20079dd5094e67'
+    url 'https://github.com/rngodev/rngo/releases/download/0.42.0/rngo-0.42.0-aarch64-apple-darwin.zip'
+    sha256 '0c57d816d118414c1fbd12f2a795d07446d3c77a839fde31eee2ce12bf8bcb52'
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url 'https://github.com/rngodev/rngo/releases/download/0.41.0/rngo-0.41.0-x86_64-unknown-linux-musl.zip'
-    sha256 '8f8f1b43fec0ef602f427787132f89a4f14501de2b0c699ba93ff9e4d502731c'
+    url 'https://github.com/rngodev/rngo/releases/download/0.42.0/rngo-0.42.0-x86_64-unknown-linux-musl.zip'
+    sha256 '400281b21be10807fae64b0789344f19c8562f9c6095e6c7a0598ee163918045'
   end
 
   def install
